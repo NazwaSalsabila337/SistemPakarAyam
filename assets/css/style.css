@@ -1,0 +1,11 @@
+/* kecil: chat bubble */
+.msg { margin:10px 0; display:flex; }
+.msg.system { justify-content:flex-start; }
+.msg.user { justify-content:flex-end; }
+.bubble { padding:10px 12px; border-radius:12px; max-width:80%; }
+.system-bubble { background:#f0f3f8; color:#111; border-radius:12px; }
+.user-bubble { background:#0d6efd; color:#fff; border-radius:12px; }
+.chat-controls { padding:12px; margin-top:6px; border-radius:10px; background:transparent; }
+.btn-yes { background: linear-gradient(135deg,#19D06A 0%,#14A453 100%); color:#fff; border:0; padding:.6rem 1rem; border-radius:10px; }
+.btn-no { background: linear-gradient(135deg,#FF6B6B 0%,#FF3B30 100%); color:#fff; border:0; padding:.6rem 1rem; border-radius:10px; }
+.btn-restart { background:#fff; border:1px solid #ddd; padding:.6rem 1rem; border-radius:10px; }
